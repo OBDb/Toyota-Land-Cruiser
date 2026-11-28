@@ -70,6 +70,7 @@ supported_commands_by_ecu:
   - 7DF.011C
   - 7DF.0131
   - 7DF.0134
+  - 7DF.0143
   - 7DF.0144
   - 7DF.0145
   - 7DF.0147
@@ -333,8 +334,6 @@ unsupported_commands_by_ecu:
   - 7D2.7DA.221F4A:LANDCRUISER_ACC_PEDAL_POS_2
   - 7D2.7DA.221F5B|fc=1:LANDCRUISER_SOC
   - 7D2.7DA.221F9A:LANDCRUISER_HVBAT_C,LANDCRUISER_HVBAT_V
-  "7DF":
-  - 7DF.0143
   "7E0":
   - 7E0.0104:LOAD_PCT
   - 7E0.0105:ECT
