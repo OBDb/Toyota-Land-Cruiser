@@ -13,6 +13,9 @@ test_cases:
     LANDCRUISER_MASTER_CYL_TEMP: 32
   response: 7B8056210067000
 - expected_values:
+    LANDCRUISER_MASTER_CYL_TEMP: 40
+  response: 7B8056210067800
+- expected_values:
     LANDCRUISER_MASTER_CYL_TEMP: 46
   response: 7B8056210067E00
 - expected_values:

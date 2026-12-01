@@ -22,6 +22,9 @@ test_cases:
     LANDCRUISER_INTERCOOLER_WATER: 80.53712
   response: 70805622820338B
 - expected_values:
+    LANDCRUISER_INTERCOOLER_WATER: 80.76905
+  response: 7080562282033B1
+- expected_values:
     LANDCRUISER_INTERCOOLER_WATER: 80.86061
   response: 7080562282033C0
 - expected_values:

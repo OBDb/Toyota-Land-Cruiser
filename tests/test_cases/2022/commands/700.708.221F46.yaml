@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     LANDCRUISER_AMBIENT_T: 27
   response: 70804621F4643
+- expected_values:
+    LANDCRUISER_AMBIENT_T: 34
+  response: 70804621F464A

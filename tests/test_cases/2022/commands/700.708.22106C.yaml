@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     LANDCRUISER_DIST_SINCE_BAT_DISC: 25876
   response: 7080562106C6514
+- expected_values:
+    LANDCRUISER_DIST_SINCE_BAT_DISC: 26654
+  response: 7080562106C681E
