@@ -9,6 +9,10 @@ test_cases:
     LANDCRUISER_ECT_INIT: 85.625
   response: 708056210416BC9
 - expected_values:
+    LANDCRUISER_ECT_IGN: 28.75
+    LANDCRUISER_ECT_INIT: 90.625
+  response: 708056210416ED1
+- expected_values:
     LANDCRUISER_ECT_IGN: 40.625
     LANDCRUISER_ECT_INIT: 40.625
   response: '708056210418181'

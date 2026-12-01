@@ -19,6 +19,9 @@ test_cases:
     LANDCRUISER_2ND_TRUBOCHARGER_OUTLET_P: 100.42
   response: 708056211AF273A
 - expected_values:
+    LANDCRUISER_2ND_TRUBOCHARGER_OUTLET_P: 100.85
+  response: 708056211AF2765
+- expected_values:
     LANDCRUISER_2ND_TRUBOCHARGER_OUTLET_P: 101.07
   response: 708056211AF277B
 - expected_values:

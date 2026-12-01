@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     LANDCRUISER_ATF_THERMAL_DEGRAD_EST: 789
   response: 7090562162B0315
+- expected_values:
+    LANDCRUISER_ATF_THERMAL_DEGRAD_EST: 808
+  response: 7090562162B0328
