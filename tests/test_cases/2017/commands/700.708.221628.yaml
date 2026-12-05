@@ -1,0 +1,23 @@
+command_id: 700.708.221628
+test_cases:
+- expected_values:
+    LANDCRUISER_TRANS_FLUID_POST_T_3: 4.375
+  response: 708056216282C60
+- expected_values:
+    LANDCRUISER_TRANS_FLUID_POST_T_3: 5
+  response: 708056216282D00
+- expected_values:
+    LANDCRUISER_TRANS_FLUID_POST_T_3: 6.875
+  response: 708056216282EE0
+- expected_values:
+    LANDCRUISER_TRANS_FLUID_POST_T_3: 8.125
+  response: '708056216283020'
+- expected_values:
+    LANDCRUISER_TRANS_FLUID_POST_T_3: 8.75
+  response: 7080562162830C0
+- expected_values:
+    LANDCRUISER_TRANS_FLUID_POST_T_3: 9.375
+  response: '708056216283160'
+- expected_values:
+    LANDCRUISER_TRANS_FLUID_POST_T_3: 10
+  response: '708056216283200'

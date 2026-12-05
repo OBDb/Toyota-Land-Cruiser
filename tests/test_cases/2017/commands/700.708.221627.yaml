@@ -1,0 +1,20 @@
+command_id: 700.708.221627
+test_cases:
+- expected_values:
+    LANDCRUISER_ATF_T_PAN_V3: 2.5
+  response: 708056216272A80
+- expected_values:
+    LANDCRUISER_ATF_T_PAN_V3: 3.125
+  response: 708056216272B20
+- expected_values:
+    LANDCRUISER_ATF_T_PAN_V3: 4.375
+  response: 708056216272C60
+- expected_values:
+    LANDCRUISER_ATF_T_PAN_V3: 5
+  response: 708056216272D00
+- expected_values:
+    LANDCRUISER_ATF_T_PAN_V3: 5.625
+  response: 708056216272DA0
+- expected_values:
+    LANDCRUISER_ATF_T_PAN_V3: 6.25
+  response: '708056216272E40'

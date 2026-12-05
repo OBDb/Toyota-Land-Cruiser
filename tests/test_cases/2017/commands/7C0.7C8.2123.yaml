@@ -1,0 +1,26 @@
+command_id: 7C0.7C8.2123
+test_cases:
+- expected_values:
+    LANDCRUISER_ECT_7C0: 18.5
+  response: 7C803612325
+- expected_values:
+    LANDCRUISER_ECT_7C0: 24.5
+  response: 7C803612331
+- expected_values:
+    LANDCRUISER_ECT_7C0: 30
+  response: 7C80361233C
+- expected_values:
+    LANDCRUISER_ECT_7C0: 34.5
+  response: 7C803612345
+- expected_values:
+    LANDCRUISER_ECT_7C0: 39
+  response: 7C80361234E
+- expected_values:
+    LANDCRUISER_ECT_7C0: 41.5
+  response: 7C803612353
+- expected_values:
+    LANDCRUISER_ECT_7C0: 43
+  response: 7C803612356
+- expected_values:
+    LANDCRUISER_ECT_7C0: 44.5
+  response: 7C803612359
