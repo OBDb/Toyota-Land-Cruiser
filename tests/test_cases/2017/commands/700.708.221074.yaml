@@ -1,0 +1,20 @@
+command_id: 700.708.221074
+test_cases:
+- expected_values:
+    LANDCRUISER_EOP_700: 149.92188
+  response: 70805621074077F
+- expected_values:
+    LANDCRUISER_EOP_700: 150.54688
+  response: '708056210740787'
+- expected_values:
+    LANDCRUISER_EOP_700: 154.53125
+  response: 7080562107407BA
+- expected_values:
+    LANDCRUISER_EOP_700: 156.01562
+  response: 7080562107407CD
+- expected_values:
+    LANDCRUISER_EOP_700: 157.57812
+  response: '7080562107407E1'
+- expected_values:
+    LANDCRUISER_EOP_700: 161.17188
+  response: 70805621074080F

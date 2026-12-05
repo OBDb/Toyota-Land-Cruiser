@@ -1,0 +1,23 @@
+command_id: 700.708.22112C
+test_cases:
+- expected_values:
+    LANDCRUISER_INJ_VOLUME_TGT: 8.65223
+  response: 7080562112C01BB
+- expected_values:
+    LANDCRUISER_INJ_VOLUME_TGT: 9.12098
+  response: 7080562112C01D3
+- expected_values:
+    LANDCRUISER_INJ_VOLUME_TGT: 9.25769
+  response: 7080562112C01DA
+- expected_values:
+    LANDCRUISER_INJ_VOLUME_TGT: 9.41394
+  response: 7080562112C01E2
+- expected_values:
+    LANDCRUISER_INJ_VOLUME_TGT: 9.62878
+  response: 7080562112C01ED
+- expected_values:
+    LANDCRUISER_INJ_VOLUME_TGT: 10.46862
+  response: 7080562112C0218
+- expected_values:
+    LANDCRUISER_INJ_VOLUME_TGT: 10.70299
+  response: 7080562112C0224
