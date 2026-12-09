@@ -1,0 +1,5 @@
+command_id: 7B0.7B8.213C|f=2026-;-2021
+test_cases:
+- expected_values:
+    LANDCRUISER_STOP_LIGHT_RELAY: 0
+  response: 7B803613C00

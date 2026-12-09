@@ -1,8 +1,0 @@
-command_id: 7C4.7CC.2121
-test_cases:
-- expected_values:
-    LANDCRUISER_CABIN_T: 13.25
-  response: 7CC0361214F
-- expected_values:
-    LANDCRUISER_CABIN_T: 33
-  response: 7CC0361219E

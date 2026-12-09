@@ -1,0 +1,5 @@
+command_id: 7C0.7C8.2168|f=2026-;-2021
+test_cases:
+- expected_values:
+    LANDCRUISER_RHEOSTAT: 200
+  response: 7C8036168C8
