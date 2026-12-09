@@ -1,0 +1,8 @@
+command_id: 7C4.7CC.214C|f=2026-;-2021
+test_cases:
+- expected_values:
+    LANDCRUISER_EVAPORATOR_TARGET_TEMP: 3
+  response: 7CC04614C812C
+- expected_values:
+    LANDCRUISER_EVAPORATOR_TARGET_TEMP: 4
+  response: 7CC04614C8190
