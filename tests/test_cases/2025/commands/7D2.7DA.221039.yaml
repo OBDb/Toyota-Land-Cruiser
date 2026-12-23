@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.221039
+test_cases:
+- expected_values:
+    LANDCRUISER_FRONT_REAR_MOTOR_TQ: -30.476
+  response: 7DA076210391A3D08F4
+- expected_values:
+    LANDCRUISER_FRONT_REAR_MOTOR_TQ: -30.467
+  response: 7DA076210391A3D08FD
+- expected_values:
+    LANDCRUISER_FRONT_REAR_MOTOR_TQ: -30.461
+  response: 7DA076210391A3D0903
+- expected_values:
+    LANDCRUISER_FRONT_REAR_MOTOR_TQ: -30.413
+  response: 7DA076210391AA30933
