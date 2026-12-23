@@ -4,5 +4,5 @@ test_cases:
     LANDCRUISER_VSS_V2: 0
   response: 7DA04621F0D00
 - expected_values:
-    LANDCRUISER_VSS_V2: 132
-  response: 7DA04621F0D84
+    LANDCRUISER_VSS_V2: 143
+  response: 7DA04621F0D8F
