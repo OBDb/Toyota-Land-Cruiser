@@ -2,7 +2,7 @@ command_id: 7D2.7DA.2215EE
 test_cases:
 - expected_values:
     LANDCRUISER_12V_V_7D2: 12.5917
-  response: 7DA056215EE28E8
+  response: 7DA056215EE28D6
 - expected_values:
     LANDCRUISER_12V_V_7D2: 12.5917
   response: 7DA056215EE28FE
