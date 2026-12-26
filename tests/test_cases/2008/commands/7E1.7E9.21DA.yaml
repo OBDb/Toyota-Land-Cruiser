@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.21DA
+test_cases:
+- expected_values:
+    LANDCRUISER_TQ_CONV_TURBINE_WHL: 6
+  response: 7E90461DA0104

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2142
+test_cases:
+- expected_values:
+    LANDCRUISER_BAT_CURRENT: -73.81743
+  response: '7E80461423469'
+- expected_values:
+    LANDCRUISER_BAT_CURRENT: -73.2948
+  response: 7E804614234F2
+- expected_values:
+    LANDCRUISER_BAT_CURRENT: -73.21851
+  response: '7E80461423506'

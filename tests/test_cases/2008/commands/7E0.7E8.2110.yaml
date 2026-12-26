@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2110
+test_cases:
+- expected_values:
+    LANDCRUISER_MAF_21: 8.32
+  response: '7E80461100340'
+- expected_values:
+    LANDCRUISER_MAF_21: 22.89
+  response: 7E804611008F1
+- expected_values:
+    LANDCRUISER_MAF_21: 30.84
+  response: 7E80461100C0C

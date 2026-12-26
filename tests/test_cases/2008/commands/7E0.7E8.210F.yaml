@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.210F
+test_cases:
+- expected_values:
+    LANDCRUISER_IAT_21: 8
+  response: 7E803610F30
+- expected_values:
+    LANDCRUISER_IAT_21: 9
+  response: 7E803610F31
+- expected_values:
+    LANDCRUISER_IAT_21: 10
+  response: 7E803610F32
