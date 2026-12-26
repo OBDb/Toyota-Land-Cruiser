@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.21E7
+test_cases:
+- expected_values:
+    LANDCRUISER_EGR_STEP: 2
+  response: 7E80661E7022B4D00

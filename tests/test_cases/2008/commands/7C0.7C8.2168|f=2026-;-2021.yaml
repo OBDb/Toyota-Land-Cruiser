@@ -1,0 +1,14 @@
+command_id: 7C0.7C8.2168|f=2026-;-2021
+test_cases:
+- expected_values:
+    LANDCRUISER_RHEOSTAT: 251
+  response: 7C8036168FB
+- expected_values:
+    LANDCRUISER_RHEOSTAT: 252
+  response: 7C8036168FC
+- expected_values:
+    LANDCRUISER_RHEOSTAT: 253
+  response: 7C8036168FD
+- expected_values:
+    LANDCRUISER_RHEOSTAT: 254
+  response: 7C8036168FE

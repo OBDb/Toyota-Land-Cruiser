@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.21E4
+test_cases:
+- expected_values:
+    LANDCRUISER_INJ_PW: 0.51137
+  response: 7E80361E404

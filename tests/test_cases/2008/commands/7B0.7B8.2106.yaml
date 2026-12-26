@@ -1,0 +1,18 @@
+command_id: 7B0.7B8.2106
+test_cases:
+- expected_values:
+    LANDCRUISER_YAW_1: 0
+    LANDCRUISER_YAW_2: 0
+  response: 7B806610680807FA6
+- expected_values:
+    LANDCRUISER_YAW_1: 0
+    LANDCRUISER_YAW_2: 0
+  response: 7B806610680807FB5
+- expected_values:
+    LANDCRUISER_YAW_1: 0
+    LANDCRUISER_YAW_2: 0
+  response: 7B806610680807FC4
+- expected_values:
+    LANDCRUISER_YAW_1: 0
+    LANDCRUISER_YAW_2: 0
+  response: 7B806610680807FD3
