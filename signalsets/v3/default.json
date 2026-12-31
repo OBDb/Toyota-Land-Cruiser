@@ -1048,7 +1048,7 @@
     {"id": "LANDCRUISER_VEHICLE_SPEED_V2",       "path": "Movement", "fmt": {"bix": 80, "len": 8,  "max": 255,                                                      "unit": "kilometersPerHour" }, "name": "Vehicle speed",       "suggestedMetric": "speed"},
     {"id": "LANDCRUISER_ENGINE_RUN_TIME_V2",     "path": "Engine",   "fmt": {"bix": 88, "len": 16, "max": 65535,                                                    "unit": "seconds"           }, "name": "Engine run time"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 0.25, "filter": { "from": 2020 }, "dbgfilter": { "years": [2021], "from": 2023 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 0.25, "filter": { "from": 2020 }, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "LANDCRUISER_CALCULATED_LOAD_7E0",      "path": "Engine",   "fmt": {            "len": 8,  "max": 100,                "mul": 100, "div": 255,               "unit": "percent"           }, "name": "Calculated load_7e0"},
     {"id": "LANDCRUISER_VEHICLE_LOAD",             "path": "Engine",   "fmt": {"bix": 8,   "len": 16, "max": 100,                "mul": 100, "div": 65535,             "unit": "percent"           }, "name": "Vehicle load"},
